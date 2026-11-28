@@ -1,19 +1,19 @@
 {
   "configured": true,
-  "checkedAt": "2026-11-28T13:31:21.574Z",
+  "checkedAt": "2026-11-28T21:14:56.327Z",
   "monitoring": {
-    "previousCheckedAt": "2026-11-28T04:34:01.376Z",
-    "intervalSeconds": 32240
+    "previousCheckedAt": "2026-11-28T13:31:21.574Z",
+    "intervalSeconds": 27815
   },
   "player": {
     "steamId": "76561199524001992",
     "name": "Фyppи фeмбoй",
     "profileUrl": "https://steamcommunity.com/id/quixylon/",
     "avatar": "https://avatars.steamstatic.com/a4099371a4e8f692c6ae6ee2056e08dc289dd65b_full.jpg",
-    "status": "snooze",
-    "personaState": "snooze",
+    "status": "offline",
+    "personaState": "offline",
     "gameName": null,
     "gameId": null,
-    "lastLogoff": "2026-11-28T13:07:26.000Z"
+    "lastLogoff": "2026-11-28T17:54:43.000Z"
   }
 }
