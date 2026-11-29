@@ -1,9 +1,9 @@
 {
   "configured": true,
-  "checkedAt": "2026-11-28T21:14:56.327Z",
+  "checkedAt": "2026-11-29T02:11:42.967Z",
   "monitoring": {
-    "previousCheckedAt": "2026-11-28T13:31:21.574Z",
-    "intervalSeconds": 27815
+    "previousCheckedAt": "2026-11-28T21:14:56.327Z",
+    "intervalSeconds": 17807
   },
   "player": {
     "steamId": "76561199524001992",
