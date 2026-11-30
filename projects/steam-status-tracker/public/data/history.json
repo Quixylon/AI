@@ -2147,6 +2147,15 @@
     "gameName": "Counter-Strike 2",
     "gameId": "730",
     "startedAt": "2026-11-30T09:16:12.082Z",
+    "endedAt": "2026-11-30T22:41:59.597Z",
+    "durationSeconds": 48348
+  },
+  {
+    "status": "offline",
+    "personaState": "offline",
+    "gameName": null,
+    "gameId": null,
+    "startedAt": "2026-11-30T22:41:59.597Z",
     "endedAt": null,
     "durationSeconds": null
   }
