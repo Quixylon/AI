@@ -2174,6 +2174,15 @@
     "gameName": null,
     "gameId": null,
     "startedAt": "2026-12-02T09:02:17.735Z",
+    "endedAt": "2026-12-03T11:20:14.867Z",
+    "durationSeconds": 94677
+  },
+  {
+    "status": "online",
+    "personaState": "online",
+    "gameName": null,
+    "gameId": null,
+    "startedAt": "2026-12-03T11:20:14.867Z",
     "endedAt": null,
     "durationSeconds": null
   }
