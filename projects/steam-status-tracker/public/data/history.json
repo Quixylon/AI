@@ -2210,6 +2210,15 @@
     "gameName": null,
     "gameId": null,
     "startedAt": "2026-12-04T23:11:26.500Z",
+    "endedAt": "2026-12-05T04:22:07.454Z",
+    "durationSeconds": 18641
+  },
+  {
+    "status": "offline",
+    "personaState": "offline",
+    "gameName": null,
+    "gameId": null,
+    "startedAt": "2026-12-05T04:22:07.454Z",
     "endedAt": null,
     "durationSeconds": null
   }
