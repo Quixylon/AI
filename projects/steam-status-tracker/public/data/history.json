@@ -2219,6 +2219,15 @@
     "gameName": null,
     "gameId": null,
     "startedAt": "2026-12-05T04:22:07.454Z",
+    "endedAt": "2026-12-05T13:32:22.520Z",
+    "durationSeconds": 33015
+  },
+  {
+    "status": "in-game",
+    "personaState": "online",
+    "gameName": "Casualties: Unknown",
+    "gameId": "4576490",
+    "startedAt": "2026-12-05T13:32:22.520Z",
     "endedAt": null,
     "durationSeconds": null
   }
